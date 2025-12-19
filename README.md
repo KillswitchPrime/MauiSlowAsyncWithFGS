@@ -14,3 +14,11 @@ How should this be handled? Does every single navigation attempt need to be chec
 This is the exception created in this scenario: <img width="1272" height="717" alt="bilde" src="https://github.com/user-attachments/assets/76ced0c6-3be7-45b2-88d2-4642590fc019" />
 
 Another weird quirk is with `DisplayPromptAsync()`, which is entirely ignored when the app is swiped. It is as if the code lines do not exist at all.
+This does not really cause any issues at least.
+
+## Repro steps
+1. Launch the app
+2. Navigate to the `ServiceControl` page and start the Foreground Service (need to allow notifications to see the notification in the top bar)
+3. Navigate back to `HomePage` and click the "Start Slow Async Task" button
+4. Within ten seconds open app explorer and swipe away the app
+5. Wait until the delay finishes, and observe result
