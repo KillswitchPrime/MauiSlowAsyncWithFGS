@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewModels="clr-namespace:SlowAsyncWithFGS.ViewModels"
+             x:Class="SlowAsyncWithFGS.Pages.HomePage"
+             x:DataType="viewModels:HomeViewModel"
+             Title="Home"
+             BackgroundColor="{Binding BackgroundColor}">
+    <VerticalStackLayout Spacing="20" Padding="24">
+        <Label Text="{Binding WelcomeMessage}" FontSize="32" HorizontalOptions="Center" />
+        <Label Text="{Binding InstructionText}" />
+        <Button Text="Go To Service" Command="{Binding NavigateToServiceCommand}" TextColor="White"/>
+        <Button Text="Start Slow Async Task" Command="{Binding StartSlowAsyncTaskCommand}" Clicked="Button_OnClicked" TextColor="White"/>
+    </VerticalStackLayout>
+</ContentPage>
+

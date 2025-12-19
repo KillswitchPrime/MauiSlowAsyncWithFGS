@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             xmlns:viewModels="clr-namespace:SlowAsyncWithFGS.ViewModels"
+             x:Class="SlowAsyncWithFGS.Pages.ServiceControlPage"
+             x:DataType="viewModels:ServiceControlViewModel"
+             Title="Service Control">
+    <VerticalStackLayout Spacing="20" Padding="24">
+        <Label Text="Foreground Service Control" FontSize="24" HorizontalOptions="Center" />
+        <Label Text="{Binding StatusText}" FontSize="16" />
+        <Button Text="Start Service" Command="{Binding StartServiceCommand}" />
+        <Button Text="Stop Service" Command="{Binding StopServiceCommand}" />
+    </VerticalStackLayout>
+</ContentPage>
